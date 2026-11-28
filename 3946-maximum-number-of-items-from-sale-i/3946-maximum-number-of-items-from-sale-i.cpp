@@ -42,8 +42,32 @@ public:
             copies[i] = copy;
         }
 
-        memset(m, -1, sizeof(m));
-        return solve(items, budget, copies, minPrice, n);
+        // memset(m, -1, sizeof(m));
+        // return solve(items, budget, copies, minPrice, n);
         
+        // TABULATION
+        vector<vector<int>> t(n + 1, vector<int>(budget + 1, 0));
+
+        // for n = 0 base case
+        for(int b = 0; b <= budget; b++) {
+            t[0][b] = b / minPrice;
+        }
+
+        for(int i = 1; i <= n; i++) {
+            for(int b = 0; b <= budget; b++) {
+                int price = items[i - 1][1];
+                int take = 0;
+
+                if(price <= b) {
+                    take = 1 + copies[i - 1] + t[i - 1][b - price];
+                }
+                int skip = t[i - 1][b];
+
+                t[i][b] = max(take, skip);
+            }
+        }
+
+        return t[n][budget];
+
     }
 };
