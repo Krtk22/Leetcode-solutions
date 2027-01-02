@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Krtk22/Leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/Krtk22/Leetcode-solutions/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Krtk22/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0152-maximum-product-subarray](https://github.com/Krtk22/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Krtk22/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Krtk22/Leetcode-solutions/tree/master/0015-3sum) |
 | [0229-majority-element-ii](https://github.com/Krtk22/Leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Krtk22/Leetcode-solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [1048-longest-string-chain](https://github.com/Krtk22/Leetcode-solutions/tree/master/1048-longest-string-chain) |
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Krtk22/Leetcode-solutions/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Krtk22/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0143-reorder-list](https://github.com/Krtk22/Leetcode-solutions/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Krtk22/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
